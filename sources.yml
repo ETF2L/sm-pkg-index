@@ -107,19 +107,24 @@ sources:
   # The ETF2L's extensions. smpkg installs itself (the extension and the smpkg
   # plugin) and sm-getopt, which its plugin needs, unasked.
   - repo: ETF2L/sm-pkg
-    assets: ["sm-pkg-v*-linux.tar.gz"]
+    assets: ["sm-pkg-v*-linux.tar.gz", "sm-pkg-v*-windows.zip"]
 
   - repo: ETF2L/sm-archive
-    assets: ["sm-archive-v*-linux.tar.gz"]
+    assets: ["sm-archive-v*-linux.tar.gz", "sm-archive-v*-windows.zip"]
 
   - repo: ETF2L/sm-crypto
 
   - repo: ETF2L/sm-getopt
+    assets: ["sm-getopt-v*-linux.tar.gz", "sm-getopt-v*-windows.zip"]
 
   - repo: ETF2L/sm-git
+    assets: ["sm-git-v*-linux.tar.gz", "sm-git-v*-windows.zip"]
 
   - repo: ETF2L/sm-stv-cameras
+    assets: ["sm-stv-cameras-v*-linux.tar.gz", "sm-stv-cameras-v*-windows.zip"]
 
   - repo: ETF2L/sm-tf2-demo-add-data
+    assets: ["tf2-demo-add-data-v*-linux.tar.gz", "tf2-demo-add-data-v*-windows.zip"]
 
   - repo: ETF2L/sm-tf2-director
+    assets: ["sm-tf2-director-v*-linux.tar.gz", "sm-tf2-director-v*-windows.zip"]
