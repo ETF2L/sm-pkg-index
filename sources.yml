@@ -1,7 +1,7 @@
 # Copyright 2026 ETF2L Contributors, davenonymous
 #
 # The ETF2L's curated packages: the repositories whose latest GitHub release
-# the Update workflow (.github/workflows/update.yml) turns into index.json.
+# the Index workflow (.github/workflows/index.yml) turns into index.json.
 # docs/package-index.md of ETF2L/sm-pkg describes the keys. A package id is
 # <namespace>/<name>; the namespace defaults to the owner, the name to the
 # repository, both in lower case.

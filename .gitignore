@@ -1,0 +1,7 @@
+# Copyright 2026 ETF2L Contributors, davenonymous
+# Never tracked: Claude's working files and notes, reports
+.claude/
+HANDOVER.md
+
+# Written by a local index build
+/index.json
